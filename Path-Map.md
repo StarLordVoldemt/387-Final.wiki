@@ -1,0 +1,1 @@
+There are certain paths and outcomes depending on what you do in the game listed ![here](https://github.com/StarLordVoldemt/387-Final/blob/master/20180511_222149.jpg)
