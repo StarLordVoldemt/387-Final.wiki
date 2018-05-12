@@ -1,1 +1,1 @@
-# Video of the project in action can be found ![here](https://github.com/StarLordVoldemt/387-Final/blob/master/demo.mov)
+# Video of the project in action can be downloaded at this [link](https://github.com/StarLordVoldemt/387-Final/blob/master/demo.mov)
